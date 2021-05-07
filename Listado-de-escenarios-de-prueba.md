@@ -1,5 +1,3 @@
-## Listado de escenarios de prueba
-
 | Funcionalidad | Escenario de prueba                                                                                                                                                                        | Responsable   |
 |-----|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|
 | F01 | Iniciar sesión → Crea el post con cuerpo y titulo → nos devolvemos a listado de posts → Filtramos por published posts → Verificamos que este el post.                                                                                                                                                                        | Laura   |
