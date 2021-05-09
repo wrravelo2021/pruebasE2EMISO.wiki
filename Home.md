@@ -1,1 +1,8 @@
-Welcome to the pruebasE2EMISO wiki!
+### Integrantes del grupo
+
+| Nombre           |
+|------------------|
+| Laura Bello      |
+| Emilson Quintero |
+| Gerzon Bautista  |
+| William Ravelo M |
