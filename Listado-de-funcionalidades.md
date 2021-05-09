@@ -1,5 +1,3 @@
-# Listado de funcionalidades a probar
-
 1. **Crear post:** Crear una nueva entrada en la página web con un título y contenido específico.
 2. **Editar post:** Editar el título y contenido de un post que fue previamente creado por un usuario.
 3. **Filtrar posts:** Seleccionar posts existentes que cumplen con los valores de los campos status (draft, published, scheduled) y tag.
