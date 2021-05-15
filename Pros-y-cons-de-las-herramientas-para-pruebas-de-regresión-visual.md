@@ -1,7 +1,7 @@
 ## Resemble JS
 | Pros                                                                                                                       |
 |----------------------------------------------------------------------------------------------------------------------------|
-| Permite ajustar el algoritmo y múltiples opciones de comparación                                                           |
+| Tiene una opción web que permite ajustar el algoritmo y múltiples opciones de comparación                                  |
 | A pesar de haberse diseñado y contruido para uso de la librería de regresión visual PhantomCSS, se puede ejecutar para cualquier tipo de análisis de imágenes que tengamos en el navegador.                                                                                                                   |
 
 | Cons                                                                                                                       |
