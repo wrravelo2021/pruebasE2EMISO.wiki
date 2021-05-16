@@ -13,8 +13,9 @@
 
 | Pros                                                                                                                                         |
 |----------------------------------------------------------------------------------------------------------------------------------------------|
-| Integra la comparación de imágenes con el manejo de escenarios y su ejecución en un navegador.                                               |
+| Integra la comparación de imágenes con el manejo de escenarios y su ejecución en un navegador.                                         |
 | Los reportes son generados de forma automática en un formato sólido de HTML.                                                           |
+| Es una herramienta mas robusta, cuenta con mayor documentación y mas funcionalidades que ResembleJS. |
 
 | Cons                                                                                                                                         |
 |----------------------------------------------------------------------------------------------------------------------------------------------|
