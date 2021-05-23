@@ -30,11 +30,21 @@ let website = randomData['sentence'];
 
 | ID  | Escenarios de prueba                                                                                              | Generación de datos        |
 |-----|-------------------------------------------------------------------------------------------------------------------|----------------------------|
+| F01 | Iniciar sesión → Crear el post con cuerpo y título → Volver al listado de posts → Filtrar por published posts → Verificar que esté el post. | Se genera cuerpo y título del post |
+| F02 | Iniciar sesión → Crear el post con cuerpo HTML inválidos y título → Volver al listado de posts → Filtrar por published posts → Verificar que esté el post. | Se generan tags de HTML y título |
+| F07 | Iniciar sesión → Crear el post con cuerpo y título → Volver al listado de posts → Ir al sitio web → Verificar que esté el post. | Se genera cuerpo y título del post |
+| F08 | Iniciar sesión → Crear el post con cuerpo HTML inválidos y título → Volver al listado de posts → Ir al sitio web → Verificar que esté el post. | Se generan tags de HTML y título | 
+| F13 | Iniciar sesión → Crear el post con cuerpo y título → Volver al listado de posts → Editar el post → Escribir una fecha de publicación mayor a la actual → Verificar que salga error 'Must be in the past'. | Se genera cuerpo, título y fecha futura |
+| F14 | Iniciar sesión → Crear el post con cuerpo y título → Volver al listado de posts → Editar el post → Escribir una hora de publicación mayor a la actual → Verificar que salga error 'Must be in the past'.| Se genera cuerpo, título y hora futura |
 | F41 | Iniciar sesión → Ir a editar perfil → Editar website → Guardar → Ir a posts → Ir a perfil → verificar que website | Se genera website          |
 | F42 | Iniciar sesión → Ir a editar perfil → Editar website con correo → Verificar error                                 | Se genera correo           |
 | F43 | Iniciar sesión → Ir a editar perfil → Editar website con un entero → Verificar error                              | Se generao entero          |
 | F44 | Iniciar sesión → Ir a editar perfil → Editar website con una oración → Verificar error                            | Se genera oración          |
 | F45 | Iniciar sesión → Ir a editar perfil → Editar website que excede los caracteres → Verificar error                  | Se genera website invalido |
+| F49 | Iniciar sesión → Crear page con cuerpo y título → Volver al listado de pages → Filtrar por published pages → Verificar que esté la page. | Se genera cuerpo y título de la página |
+| F50 | Iniciar sesión → Crear page con cuerpo HTML inválidos y título → Volver al listado de pages → Filtrar por published pages → Verificar que esté la page. | Se genera tags HTML y título de la página |
+| F55 | Iniciar sesión → Guardar como draft el page con cuerpo y título → Volver al listado de pages → Filtrar por drafted pages → Verificar que esté el page → Volver a editar el page → Publicar el page → Volver al listado de pages → Filtrar por published pages → Verificar que esté el page. | Se genera cuerpo y título de la página|
+| F56 | Iniciar sesión → Guardar como draft el page con cuerpo y título → Volver al listado de pages → Filtrar por drafted pages → Verificar que esté el page → Volver a editar el page →  Agregar  URLs inválidas Spotify → Publicar el page → Volver al listado de pages → Filtrar por published pages → Verificar que esté el page. | Se genera cuerpo, título y urls inválidas para Spotify |
 
 ## Pool de datos (pseudo) aleatorio dinámico
 
