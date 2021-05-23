@@ -28,6 +28,14 @@ let website = randomData['sentence'];
 
 ### Escenarios
 
+| ID  | Escenarios de prueba                                                                                              | Generación de datos        |
+|-----|-------------------------------------------------------------------------------------------------------------------|----------------------------|
+| F41 | Iniciar sesión → Ir a editar perfil → Editar website → Guardar → Ir a posts → Ir a perfil → verificar que website | Se genera website          |
+| F42 | Iniciar sesión → Ir a editar perfil → Editar website con correo → Verificar error                                 | Se genera correo           |
+| F43 | Iniciar sesión → Ir a editar perfil → Editar website con un entero → Verificar error                              | Se generao entero          |
+| F44 | Iniciar sesión → Ir a editar perfil → Editar website con una oración → Verificar error                            | Se genera oración          |
+| F45 | Iniciar sesión → Ir a editar perfil → Editar website que excede los caracteres → Verificar error                  | Se genera website invalido |
+
 ## Pool de datos (pseudo) aleatorio dinámico
 
 ### Generación de datos
