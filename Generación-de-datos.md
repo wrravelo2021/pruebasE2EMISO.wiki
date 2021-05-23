@@ -38,7 +38,7 @@ En la generación de datos de esta técnica usamos un acercamiento muy parecido 
 
 Para este caso se definen los siguientes tipos de datos: palabra, email, oración, URL y slug. Una vez realizado el schema se define un Mock API que va a ser utilizado para acceder los datos de forma dinámica en medio de los escenarios y que retornara una respuesta JSON.
 
-![https://github.com/wrravelo2021/pruebasE2EMISO/blob/master/img/generacion_datos_4.png?raw=true](https://github.com/wrravelo2021/pruebasE2EMISO/blob/master/img/generacion_datos_4.png?raw=true)
+![https://github.com/wrravelo2021/pruebasE2EMISO/blob/master/img/generacion_datos_slug.png?raw=true](https://github.com/wrravelo2021/pruebasE2EMISO/blob/master/img/generacion_datos_slug.png?raw=true)
 
 Esta respuesta se consume por medio de un cliente de Javascript de Mockaroo gracias al paquete NPM mockaroo versión 0.1.7 para utilizar este paquete se define el cliente con el siguiente comando.
 
