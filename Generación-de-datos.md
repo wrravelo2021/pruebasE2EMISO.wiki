@@ -58,6 +58,10 @@ Para este caso se definen los siguientes tipos de datos: palabra, email, oració
 
 ![https://github.com/wrravelo2021/pruebasE2EMISO/blob/master/img/generacion_datos_slug.png?raw=true](https://github.com/wrravelo2021/pruebasE2EMISO/blob/master/img/generacion_datos_slug.png?raw=true)
 
+Se realizo la publicación de Apis, para la generación de la data aleatoria basada en el modelo de Ghost, para las entidades, Post, Pages y Tags.
+
+![https://github.com/wrravelo2021/pruebasE2EMISO/blob/master/img/generacion_datos_api.png?raw=true](https://github.com/wrravelo2021/pruebasE2EMISO/blob/master/img/generacion_datos_api.png?raw=true)
+
 Esta respuesta se consume por medio de un cliente de Javascript de Mockaroo gracias al paquete NPM mockaroo versión 0.1.7 para utilizar este paquete se define el cliente con el siguiente comando.
 
 ```jsx
