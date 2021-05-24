@@ -165,6 +165,17 @@ let slug = dataPoolSlug.email;
 |	F88	|	Iniciar sesión → Ir a tags → Crear un tag interno → Ir a listado de tags → Seleccionar la opción de tags internos → Verificar que este el tag → Seleccionar el tag →Modificar el tag para que sea publico → Ir a listado de tags publicos → Verificar que este el tag publico	|	Nombre del tag y descripción del tag.	|
 |	F89	|	Iniciar sesión → Ir a tags → Crear el tag → Agregar un slug al tag → Ir a listado de tags→ Verificar que este el tag.	|	Nombre del tag y descripción del tag.	|
 |	F90	|	Iniciar sesión → Ir a tags → Crear el tag → Agregar una imagen → Ir a listado de tags→ Verificar que este el tag.	|	Nombre del tag y descripción del tag.	|
+|F06.c|||
+|F06.c|||
+|F06.c|||
+|F06.c|||
+|F06.c|||
+|F06.c|||
+|F06.c|||
+|F06.c|||
+|F06.c|||
+|F06.c|||
+|F06.c|||
 
 ## Escenario aleatorio
 
