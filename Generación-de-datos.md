@@ -45,6 +45,9 @@ let website = randomData['sentence'];
 | F50 | Iniciar sesión → Crear page con cuerpo HTML inválidos y título → Volver al listado de pages → Filtrar por published pages → Verificar que esté la page. | Se genera tags HTML y título de la página |
 | F55 | Iniciar sesión → Guardar como draft el page con cuerpo y título → Volver al listado de pages → Filtrar por drafted pages → Verificar que esté el page → Volver a editar el page → Publicar el page → Volver al listado de pages → Filtrar por published pages → Verificar que esté el page. | Se genera cuerpo y título de la página|
 | F56 | Iniciar sesión → Guardar como draft el page con cuerpo y título → Volver al listado de pages → Filtrar por drafted pages → Verificar que esté el page → Volver a editar el page →  Agregar  URLs inválidas Spotify → Publicar el page → Volver al listado de pages → Filtrar por published pages → Verificar que esté el page. | Se genera cuerpo, título y urls inválidas para Spotify |
+|F08.a|Iniciar sesión → Crear el post con cuerpo OK y título OK→ Volver al listado de posts → Ir al sitio web → Verificar que esté el post → Volver al listado de posts → Eliminar el post → Ir al sitio web → Verificar que no esté.|Se genera cuerpo y título del post|
+|F09.a|Iniciar sesión → Guardar como draft la page con cuerpo OK y título OK→ Volver al listado de pages → Filtrar por drafted pages → Verificar que esté la page.|Se genera cuerpo y título del post|
+|F10.a|Iniciar sesión → Crear el page con cuerpo OK y título OK→ Volver al listado de pages → Editar el page → Escribir una fecha de publicación mayor a la actual → Verificar que salga error 'Must be in the past'.|Se genera cuerpo y título del post|
 
 ## Pool de datos (pseudo) aleatorio dinámico
 
