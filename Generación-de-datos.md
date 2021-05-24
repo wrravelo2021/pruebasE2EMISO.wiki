@@ -165,17 +165,16 @@ let slug = dataPoolSlug.email;
 |	F88	|	Iniciar sesión → Ir a tags → Crear un tag interno → Ir a listado de tags → Seleccionar la opción de tags internos → Verificar que este el tag → Seleccionar el tag →Modificar el tag para que sea publico → Ir a listado de tags publicos → Verificar que este el tag publico	|	Nombre del tag y descripción del tag.	|
 |	F89	|	Iniciar sesión → Ir a tags → Crear el tag → Agregar un slug al tag → Ir a listado de tags→ Verificar que este el tag.	|	Nombre del tag y descripción del tag.	|
 |	F90	|	Iniciar sesión → Ir a tags → Crear el tag → Agregar una imagen → Ir a listado de tags→ Verificar que este el tag.	|	Nombre del tag y descripción del tag.	|
-|F06.c|||
-|F06.c|||
-|F06.c|||
-|F06.c|||
-|F06.c|||
-|F06.c|||
-|F06.c|||
-|F06.c|||
-|F06.c|||
-|F06.c|||
-|F06.c|||
+|F06.c|Iniciar sesión → Ir a Post → Filtrar por drafted posts → Editar el primero en la lista → Settings → editar Excerpt con un texto válido (299 char) → Volver al listado de posts → Verificar que esté el post.|Contenido del Excerpt |
+|F06.d|Iniciar sesión → Ir a Post → Filtrar por drafted posts → Editar el primero en la lista → Settings → editar Excerpt con un texto inválido (301 char) → Validar error: "Excerpt cannot be longer than 300 characters."|Contenido del Excerpt|
+|F06.e|Iniciar sesión → Ir a Post → Filtrar por drafted posts → Editar el primero en la lista → Settings → Metadata → editar 'Canonical URL' con un texto válido (https://etc) → Volver al listado de posts → Verificar que esté el post.|Contenido de campo "Canonical URL"|
+|F06.f|Iniciar sesión → Ir a Post → Filtrar por drafted posts → Editar el primero en la lista → Settings → Metadata → editar 'Canonical URL' con un texto inválido → Validar error: " Please enter a valid URL "|Contenido de campo "Canonical URL"|
+|F06.j|Iniciar sesión → Ir a Post → Filtrar por drafted posts → Editar el primero en la lista → Settings → Escribir una fecha de publicación inválida (0000-00-00) → Verificar que salga error 'Invalid date'.|Contenido campo "Fecha publicación"|
+|F06.l|Iniciar sesión → Ir a Post → Filtrar por drafted posts → Editar el primero en la lista → Settings → editar la hora de la 'Publish date' con un texto inválido → Escribir una fecha de publicación inválida (0000-00-00)  → Validar error: "Invalid dateMust be in format: "15:00""|Contenido campo "Fecha publicación"|
+|F09.d|Iniciar sesión → Ir a Page → Filtrar por drafted pages → Editar el primero en la lista → Settings → editar Excerpt con un texto válido (299 char) → Volver al listado de pages → Verificar que esté el page.|Contenido del Excerpt|
+|F09.e|Iniciar sesión → Ir a Page → Filtrar por drafted pages → Editar el primero en la lista → Settings → editar Excerpt con un texto inválido (301 char) → Validar error: "Excerpt cannot be longer than 300 characters."|Contenido del Excerpt|
+|F10.c|Iniciar sesión → Ir a Page → Filtrar por drafted pages → Editar el primero en la lista → Settings → Escribir una fecha de publicación inválida (0000-00-00) → Verificar que salga error 'Invalid date'.|Contenido campo "Fecha publicación"|
+|F10.e|Iniciar sesión → Ir a Page → Filtrar por drafted pages → Editar el primero en la lista → Settings → editar la hora de la 'Publish date' con un texto inválido → Escribir una fecha de publicación inválida (0000-00-00)  → Validar error: "Invalid dateMust be in format: "15:00""|Contenido campo "Fecha publicación"|
 
 ## Escenario aleatorio
 
