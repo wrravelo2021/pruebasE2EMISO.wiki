@@ -40,7 +40,6 @@
 |	F88	|	Iniciar sesión → Ir a tags → Crear un tag interno → Ir a listado de tags → Seleccionar la opción de tags internos → Verificar que este el tag → Seleccionar el tag →Modificar el tag para que sea publico → Ir a listado de tags publicos → Verificar que este el tag publico	|	Gerzon	|
 |	F89	|	Iniciar sesión → Ir a tags → Crear el tag → Agregar un slug al tag → Ir a listado de tags→ Verificar que este el tag.	|	Gerzon	|
 |	F90	|	Iniciar sesión → Ir a tags → Crear el tag → Agregar una imagen → Ir a listado de tags→ Verificar que este el tag.	|	Gerzon	|
-
 | F16 | Iniciar sesión → Crear el post con cuerpo y título → Volver al listado de posts → Cerrar sesión → Ir al listado de post → Verificar que esté el post.                                                                                                                                                            | William |
 | F17 | Iniciar sesión → Guardar como draft el post con cuerpo y título → Volver al listado de posts → Filtrar por draft posts → Verificar que esté el post → Volver a editar el post → Publicar el post → Volver al listado de posts → Filtrar por published posts → Verificar que esté el post. | William |
 | F18 | Iniciar sesión → Ir a editar perfil → Cambiar contraseña → Guardar → Cerrar sesión → Iniciar sesión con la contraseña vieja → Verificar que diga que la contraseña está mal.                                                                                                                                                  | William |
