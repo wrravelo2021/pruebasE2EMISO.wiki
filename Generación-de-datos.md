@@ -114,11 +114,21 @@ let slug = dataPoolSlug.email;
 
 | ID  | Escenarios de prueba                                                                                  | Generación de datos      |
 |-----|-------------------------------------------------------------------------------------------------------|--------------------------|
+| F03 | Iniciar sesión → Crear el post con cuerpo URLs inválidas YouTube y título → Volver al listado de posts → Filtrar por published posts → Verificar que esté el post. | Se genera título y urls |
+| F04 | Iniciar sesión → Crear el post con cuerpo imágenes unsplash y título → Volver al listado de posts → Filtrar por published posts → Verificar que esté el post. | Se genera título y palabras de búsqueda |
+| F09 | Iniciar sesión → Crear el post con cuerpo URLs inválidas Twitter y título → Volver al listado de posts → Ir al sitio web → Verificar que esté el post. | Se genera título y urls |
+| F10 | Iniciar sesión → Crear el post con cuerpo imágenes unsplash y título → Volver al listado de posts → Ir al sitio web → Verificar que esté el post. | Se genera título y palabras de búsqueda |
+| F15 | Iniciar sesión → Crear el post con cuerpo y título → Volver al listado de posts → Editar el post → Escribir tag inexistente → Escribir una fecha de publicación mayor a la actual → Verificar que salga error 'Must be in the past'. | Se genera cuerpo, título, tag, fecha futura |
 | F35 | Iniciar sesión → Ir a editar perfil → Editar slug vacio → Verificar error                             | Se genera slug           |
 | F36 | Iniciar sesión → Ir a editar perfil → Editar slug con un URL → Verificar error                        | Se genera slug y URL     |
 | F38 | Iniciar sesión → Ir a editar perfil → Editar slug con oración que contiene espacios → Verificar error | Se genera slug y oración |
 | F39 | Iniciar sesión → Ir a editar perfil → Editar slug con correo electronico → Verificar error            | Se genera correo         |
 | F40 | Iniciar sesión → Ir a editar perfil → Editar slug que excede los caracteres → Verificar error         | Se genera slug invalido  |
+| F46 | Iniciar sesión → Crear el post con cuerpo HTMLs inválidos y título → Volver al listado de posts → Editar el post → Escribir una fecha de publicación mayor a la actual → Verificar que salga error 'Must be in the past'. | Se genera título, tags de HTML y fecha futura |
+| F51 | Iniciar sesión → Crear page con cuerpo URLs inválidas CodePen y título → Volver al listado de pages → Filtrar por published pages → Verificar que esté la page. | Se genera título y URLs |
+| F52 | Iniciar sesión → Crear page con cuerpo imágenes unsplash y título → Volver al listado de pages → Filtrar por published pages → Verificar que esté la page. | Se genera título, palabras de búsqueda |
+| F57 | Iniciar sesión → Guardar como draft el page con cuerpo y título con más de 255 caracteres → Verificar que no se pueda volver atrás → Ingresar menos caracteres → Volver al listado de pages → Filtrar por drafted pages → Verificar que esté el page → Volver a editar el page → Publicar el page → Volver al listado de pages → Filtrar por published pages → Verificar que esté el page. | Se genera título largo, título corto y cuerpo |
+| F58 | Iniciar sesión → Guardar como draft el page con cuerpo URLs inválidas SoundCloud y título → Volver al listado de pages → Filtrar por drafted pages → Verificar que esté el page → Volver a editar el page → Publicar el page → Volver al listado de pages → Filtrar por published pages → Verificar que esté el page. | Se generan URLs y título |
 
 ## Escenario aleatorio
 
